@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE configuration
+	PUBLIC "-//mybatis.org//DTD Config 3.0//EN"
+	"http://mybatis.org/dtd/mybatis-3-config.dtd">
+
+<configuration>
+	<typeAliases>
+		<typeAlias alias="IpDataVO" type="ipadmin.vo.IpDataVO" />
+	</typeAliases>
+	
+	<environments default="development">
+		<environment id="development">
+			<transactionManager type="JDBC"/>
+			
+			<!--connecting to Local Oracle -->
+<!--  			<property name="url" value="jdbc:oracle:thin:@210.93.6.17:1521:ora8" />		-->
+<!-- 				<property name="url" value="jdbc:oracle:thin:@(DESCRIPTION= (ADDRESS_LIST= (ADDRESS= (PROTOCOL=TCP)(HOST=210.93.6.17)
+									(PORT=1521)))(CONNECT_DATA= (SERVICE_NAME=ORA8)))" /> -->		
+			<dataSource type="POOLED">
+				<property name="driver" value="oracle.jdbc.driver.OracleDriver" />
+<!--  	  		<property name="url" value="jdbc:oracle:thin:@//210.93.6.17/ORA8" />	-->
+
+   				<property name="url" value="jdbc:oracle:thin:@localhost:1521:xe"/>
+<!--  	 		<property name="url" value="jdbc:oracle:thin:@(DESCRIPTION=(ADDRESS_LIST=(ADDRESS=(PROTOCOL=TCP)(HOST=210.93.6.17)(PORT=1521)))(CONNECT_DATA=(SERVICE_NAME=ORA8)))" />	  -->
+
+				<property name="username" value="comm" />
+				<property name="password" value="comm7" />
+			</dataSource>
+		</environment>
+	</environments>
+	<mappers>
+		<mapper resource="ipadmin/mybatis-mapper-Oracle.xml"/>
+	</mappers>
+</configuration>

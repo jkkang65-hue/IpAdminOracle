@@ -1,0 +1,14 @@
+eclipse.preferences.version=1
+encoding//WebContent/backup/getData.jsp=UTF-8
+encoding//WebContent/backup/getDataTest.jsp=UTF-8
+encoding//WebContent/jquery-ui-1.10.4.custom/development-bundle/external/globalize.culture.de-DE.js=UTF-8
+encoding//WebContent/jquery-ui-1.10.4.custom/development-bundle/external/globalize.culture.ja-JP.js=UTF-8
+encoding//WebContent/jquery.jqGrid-4.5.2/js/i18n/grid.locale-kr.js=UTF-8
+encoding//WebContent/jquery.jqGrid-4.5.2/src/i18n/grid.locale-kr.js=UTF-8
+encoding//WebContent/jquery.jqGrid-4.6.0/js/i18n/grid.locale-kr.js=UTF-8
+encoding//WebContent/jquery.jqGrid-4.6.0/src/i18n/grid.locale-kr.js=UTF-8
+encoding//WebContent/js/exportData.js=UTF-8
+encoding//WebContent/js/ipadmin.js=UTF-8
+encoding//src/ipadmin/jqgrid/GenerateGridPDFs.java=UTF-8
+encoding//src/ipadmin/jqgrid/JQGridServlet.java=UTF-8
+encoding//src/log4j.properties=EUC-KR
